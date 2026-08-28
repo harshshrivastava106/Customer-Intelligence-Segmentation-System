@@ -1,34 +1,26 @@
-# Customer-Intelligence-Segmentation-System
+# Customer Intelligence Segmentation System
 
-## Project Overview
+## About the Project
 
-This project uses K-Means clustering to segment customers based on demographic and purchasing behaviour.
+This project is based on customer segmentation using K-Means clustering. The aim is to group customers based on their income, spending and purchasing behaviour.
 
-An interactive Streamlit application was developed to allow users to enter customer information and predict the corresponding customer segment.
+I also created a Streamlit application where customer details can be entered and the model predicts which customer segment they belong to. The application also shows the characteristics of the segment and a suitable business recommendation.
 
-## Features
+## Features Used
 
-* Customer segmentation using K-Means clustering
-* Feature scaling using a trained scaler
-* Interactive Streamlit web application
-* Customer segment descriptions
-* Business recommendations for each segment
+The model uses the following features:
 
-## Input Features
-
-The application uses:
-
-* Age
-* Income
-* Total Spending
-* Number of Web Purchases
-* Number of Store Purchases
-* Number of Web Visits per Month
-* Recency
+- Age
+- Income
+- Total Spending
+- Number of Web Purchases
+- Number of Store Purchases
+- Number of Web Visits per Month
+- Recency
 
 ## Customer Segments
 
-The application identifies six customer segments:
+The model divides customers into six segments:
 
 1. Senior Low Spenders
 2. Premium High-Value Customers
@@ -37,30 +29,34 @@ The application identifies six customer segments:
 5. Inactive Customers
 6. Regular Active Customers
 
-For each predicted segment, the application provides customer characteristics and a corresponding business recommendation.
+Each segment has different customer characteristics and business recommendations.
+
+## How It Works
+
+The customer data is first scaled using the saved scaler. The trained K-Means model is then used to predict the customer segment.
+
+The Streamlit application takes customer information as input and displays the predicted segment along with its characteristics and recommendation.
 
 ## Technologies Used
 
-* Python
-* Pandas
-* Scikit-learn
-* K-Means Clustering
-* Joblib
-* Streamlit
-* Jupyter Notebook
+- Python
+- Pandas
+- Scikit-learn
+- K-Means Clustering
+- Joblib
+- Streamlit
+- Jupyter Notebook
 
 ## Project Structure
 
-```text
-customer-segmentation/
-│
-├── customer_segmentation_analysis.ipynb
-├── app.py
-├── kmeans_model.pkl
-├── scaler.pkl
-├── requirements.txt
-└── README.md
-```
+Customer-Intelligence-Segmentation-System/
+
+- App.py
+- Customer_segmentation_analysis.ipynb
+- kmeans_model.pkl
+- scaler.pkl
+- requirements.txt
+- README.md
 
 ## How to Run
 
@@ -68,13 +64,3 @@ Install the required libraries:
 
 ```bash
 pip install -r requirements.txt
-```
-
-Run the Streamlit application:
-
-```bash
-streamlit run app.py
-```
-
-The application will open in your browser where customer details can be entered to predict the customer segment.
-
